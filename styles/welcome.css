@@ -89,7 +89,7 @@ body {
     margin: 0 auto 2.5rem;
 }
 
-/* --- Buttons --- */
+
 .btn-primary {
     background: var(--primary);
     color: var(--white);
@@ -125,11 +125,11 @@ body {
     cursor: pointer;
 }
 
-/* --- Features Grid --- */
+
 .features-grid {
     display: grid;
     row-gap: repeat(auto-fit, minmax(250px, 1fr)) ;
-    /* --- grid-template-cols: repeat(auto-fit, minmax(250px, 1fr));--- */
+   
         gap: 2rem;
     padding: 4rem 2rem;
     max-width: 1200px;

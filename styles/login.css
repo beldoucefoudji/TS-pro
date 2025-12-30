@@ -1,4 +1,4 @@
-/* --- Login Page Container --- */
+
 .auth-page {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Stylish gradient */
     display: flex;
@@ -8,7 +8,7 @@
     margin: 0;
 }
 
-/* --- Login Card --- */
+
 .auth-container {
     background: #ffffff;
     padding: 2.5rem;
@@ -64,7 +64,7 @@
     border-color: #667eea;
 }
 
-/* --- Action Buttons --- */
+
 .btn-primary-full {
     background-color: #667eea;
     color: white;
@@ -86,7 +86,7 @@
     transform: scale(0.98);
 }
 
-/* --- Footer Links --- */
+
 .auth-footer {
     margin-top: 1.5rem;
     font-size: 0.85rem;
@@ -108,7 +108,7 @@
     margin-top: 1rem;
 }
 
-/* --- Status Messages --- */
+
 .status-message {
     margin-top: 1rem;
     font-size: 0.85rem;

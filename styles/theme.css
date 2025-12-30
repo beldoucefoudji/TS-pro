@@ -1,11 +1,11 @@
-/* LIGHT MODE (Default) */
+
 :root {
     --bg-color: #ffffff;
     --text-color: #333333;
     --header-bg: #f8f9fa;
 }
 
-/* DARK MODE */
+
 body.dark-mode {
     --bg-color: #121212;
     --text-color: #e0e0e0;

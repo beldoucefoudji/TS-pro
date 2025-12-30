@@ -1,22 +1,22 @@
 import { DataStore } from './models/main.js';
 
-// 1. Elements Selection (Match the IDs in your HTML)
+
 const eventForm = document.getElementById('event-form') as HTMLFormElement;
 const messageDiv = document.getElementById('form-message');
 
-// 2. Auth Check
+
 const currentUser = JSON.parse(sessionStorage.getItem('currentUser') || 'null');
 if (!currentUser || currentUser.role !== 'Admin') {
     alert("Access Denied. Admins only.");
     window.location.href = 'login.html';
 }
 
-// 3. Form Submission
+
 if (eventForm) {
     eventForm.addEventListener('submit', (e: Event) => {
         e.preventDefault();
 
-        // Get values manually by ID (matching your HTML)
+       
         const titleVal = (document.getElementById('title') as HTMLInputElement).value;
         const descVal = (document.getElementById('description') as HTMLTextAreaElement).value;
         const dateVal = (document.getElementById('date') as HTMLInputElement).value;
@@ -42,8 +42,6 @@ if (eventForm) {
                 }
                 alert("Event Created Successfully!");
                 
-                // Redirect to the Student View page to see the result
-                // Update this path to match your actual file location
                 window.location.href = "student.html"; 
             }
         } catch (error) {
@@ -66,24 +64,24 @@ if (eventForm) {
             <button class="btn-delete" data-id="${event.id}">Delete Event</button>
         `;
 
-        // Add click listener for deletion
+        
         row.querySelector('.btn-delete')?.addEventListener('click', () => {
             if (confirm(`Are you sure you want to delete "${event.title}"?`)) {
                 DataStore.deleteEvent(event.id);
-                renderAdminEvents(); // Refresh the list immediately
+                renderAdminEvents(); 
             }
         });
 
         adminGrid.appendChild(row);
     });
 }function showParticipants(eventId: number) {
-    // 1. Get all registrations
+    
     const allRegs = DataStore.getAllRegistrations();
     
-    // 2. Filter for this specific event
+   
     const eventParticipants = allRegs.filter(reg => reg.eventId === eventId);
     
-    // 3. Display the list (e.g., in an alert or a dedicated modal/div)
+    //  Display the list 
     if (eventParticipants.length === 0) {
         alert("No students have registered for this event yet.");
     } else {
@@ -120,7 +118,7 @@ function renderAdminManagement() {
             </div>
         `;
 
-        // Action: View Participants
+        //  View Participants
         card.querySelector('.btn-view-list')?.addEventListener('click', () => {
             const participants = DataStore.getAllRegistrations().filter(r => r.eventId === event.id);
             if (participants.length === 0) {
@@ -131,11 +129,11 @@ function renderAdminManagement() {
             }
         });
 
-        // Action: Delete Event
+        //  Delete Event
         card.querySelector('.btn-delete-event')?.addEventListener('click', () => {
             if (confirm(`Are you sure you want to permanently delete "${event.title}"?`)) {
                 DataStore.deleteEvent(event.id);
-                renderAdminManagement(); // Refresh UI
+                renderAdminManagement(); 
             }
         });
 
@@ -144,6 +142,6 @@ function renderAdminManagement() {
 }
 
 
-// Run this when the admin page loads
+
 window.addEventListener('DOMContentLoaded', renderAdminManagement);
 }
