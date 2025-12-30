@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | EventPro</title>
+    <link rel="stylesheet" href="../styles/theme.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    
+</head>
+<style>
+    /* --- Auth Page Specific Styles --- */
+.auth-page {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.auth-header .logo {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.auth-header h1 {
+    font-size: 1.75rem;
+    color: #1e293b;
+    margin-bottom: 0.5rem;
+}
+
+.auth-header p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* --- Styled Form --- */
+.styled-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input-group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.input-group input {
+    padding: 0.8rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.btn-primary-full {
+    background-color: #4f46e5;
+    color: white;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 1rem;
+}
+
+.btn-primary-full:hover {
+    background-color: #4338ca;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.auth-footer a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+</style>
+<body class="auth-page">
+
+    <div class="auth-container">
+        <header class="auth-header">
+            <div class="logo">📅 Saint jean EventPro</div>
+            <h1>Create Account</h1>
+            <p>Join the Institut Saint Jean event community</p> 
+        </header>
+
+       <form id="signup-form" class="styled-form">
+    <div class="input-group">
+        <label for="reg-fullname">Full Name</label> 
+        <input type="text" id="reg-fullname" placeholder="full name" required>
+    </div>
+    
+    <div class="input-group">
+        <label for="reg-username">Username</label> 
+        <input type="text" id="reg-username" placeholder="johndoe123" required>
+    </div>
+    
+    <div class="input-group">
+        <label for="reg-email">Institutional Email</label> 
+        <input type="email" id="reg-email" placeholder="name@institutsaintjean.org" required>
+    </div>
+
+    <div class="input-group">
+        <label for="reg-password">Password</label>
+        <input type="password" id="reg-password" placeholder="••••••••" required>
+    </div>
+
+    <button type="submit" class="btn-primary-full">Register Now</button>
+</form>
+
+        <footer class="auth-footer">
+            <p>Already have an account? <a href="login.html">Log in</a></p>
+            <a href="../htmlpages/welcome.html" class="back-link">← Back to Home</a>
+           
+        </footer>
+    </div>
+<script type="module" src="../dist/theme.js"></script>
+    <script type="module" src="../dist/signup.js"></script> 
+</body>
+</html>

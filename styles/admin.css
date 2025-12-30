@@ -1,0 +1,179 @@
+/* --- Admin/Create Page Layout --- */
+.admin-page {
+    background-color: #f1f5f9; /* Soft background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-container {
+    background: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.form-header {
+    margin-bottom: 2rem;
+}
+
+.form-header h1 {
+    font-size: 1.75rem;
+    color: #1e293b;
+    margin: 10px 0;
+}
+
+/* --- Form Layout Logic --- */
+.styled-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Grid for smaller inputs (Date/Location & Category/Capacity) */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+/* Professional Input Styling */
+input, textarea, select {
+    padding: 0.75rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+    transition: all 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* --- Button Styling --- */
+.btn-primary-full {
+    background-color: #4f46e5;
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 1rem;
+}
+
+.btn-primary-full:hover {
+    background-color: #4338ca;
+}
+
+/* --- Navigation Link --- */
+.back-link {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    color: #4f46e5;
+}
+/* Container Styling */
+.admin-management {
+    background: #f9f9fb;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+}
+
+.management-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #eef0f2;
+    padding-bottom: 10px;
+}
+
+/* Event Card Styling */
+.admin-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.admin-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.event-info h4 {
+    margin: 0 0 5px 0;
+    color: #2d3436;
+}
+
+.event-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #636e72;
+}
+
+/* Action Buttons */
+.admin-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-manage {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn-view-list {
+    background-color: #0984e3;
+    color: white;
+}
+
+.btn-delete-event {
+    background-color: #ff7675;
+    color: white;
+}
+
+.btn-manage:hover {
+    opacity: 0.85;
+}

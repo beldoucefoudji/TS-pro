@@ -1,0 +1,12 @@
+{
+  "name": "webapp",
+  "version": "1.0.0",
+  "description": "saint jean event management",
+ 
+  "scripts": {
+    "beldouce": "concurrently \"tsc --watch\" \"npx live-server --open=htmlpages/welcome.html\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
